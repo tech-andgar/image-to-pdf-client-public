@@ -1,0 +1,1 @@
+function n(n,o){return n.PDFDocument.load(o,{ignoreEncryption:!0})}export{n as t};

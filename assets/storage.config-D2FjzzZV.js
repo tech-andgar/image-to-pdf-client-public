@@ -1,0 +1,1 @@
+var a={LOGS:"app_logs",APP_NAME:"pwa-app-name"};export{a as t};

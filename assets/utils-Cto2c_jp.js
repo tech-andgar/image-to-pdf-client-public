@@ -1,0 +1,1 @@
+import{r as t,t as r}from"./tailwind-utils-dRKB8u8h.js";function i(...i){return r(t(i))}export{i as t};
