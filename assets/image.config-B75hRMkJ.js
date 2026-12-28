@@ -1,0 +1,1 @@
+var t=16777216,a=1e8;function r(t,a,r=16777216){const s=t*a;if(s<=r)return{width:t,height:a,scale:1};const h=Math.sqrt(r/s);return{width:Math.round(t*h),height:Math.round(a*h),scale:h}}var s=10485760,h=.92,n=.8;export{a,t as i,s as n,r as o,n as r,h as t};
